@@ -15,13 +15,13 @@ I enjoy building intelligent systems, experimenting with algorithms and evaluati
 </p>
 
 <p align="left">
-  <img src="assets/constellate.svg" width="360" alt="Constellate — GRAPH REASONING RESEARCH. Exploring graph link prediction and graph neural networks on OGB benchmarks, with a planned application to personal knowledge graphs. PyKEEN · PyTorch Geometric · OGB. In development.">
-  <a href="https://github.com/RockeyyAbraham/Nudge"><img src="assets/nudge.svg" width="360" alt="Nudge — AGENTIC AI / EDUCATION. An adaptive study coach for KTU students, designed around four agents for planning, progress tracking, learning and coaching. Python · LangChain · Flask · Supabase. In development."></a>
+  <img src="assets/constellate.svg" width="350" alt="Constellate — GRAPH REASONING RESEARCH. Exploring graph link prediction and graph neural networks on OGB benchmarks, with a planned application to personal knowledge graphs. PyKEEN · PyTorch Geometric · OGB. In development."> &ensp;
+  <a href="https://github.com/RockeyyAbraham/Nudge"><img src="assets/nudge.svg" width="350" alt="Nudge — AGENTIC AI / EDUCATION. An adaptive study coach for KTU students, designed around four agents for planning, progress tracking, learning and coaching. Python · LangChain · Flask · Supabase. In development."></a>
 </p>
 
 <p align="left">
-  <a href="https://github.com/RockeyyAbraham/AIPacMan"><img src="assets/pacman.svg" width="360" alt="AI Pac-Man — MULTI-AGENT AI. A team extension of Berkeley CS188 Pac-Man with coordinated ghost search, predictive movement and tactical decision-making. Python · A* · Minimax · Alpha-Beta Pruning · Expectimax"></a>
-  <a href="https://github.com/RockeyyAbraham/15_RRR_ACMNexus26"><img src="assets/sentinel.svg" width="360" alt="Sentinel — DIGITAL ASSET PROTECTION. Detects piracy through audio and video fingerprinting, with AI-assisted legal automation. Third place at ACM Nexus 2026. OpenCV · Flask · React"></a>
+  <a href="https://github.com/RockeyyAbraham/AIPacMan"><img src="assets/pacman.svg" width="350" alt="AI Pac-Man — MULTI-AGENT AI. A team extension of Berkeley CS188 Pac-Man with coordinated ghost search, predictive movement and tactical decision-making. Python · A* · Minimax · Alpha-Beta Pruning · Expectimax"></a> &ensp;
+  <a href="https://github.com/RockeyyAbraham/15_RRR_ACMNexus26"><img src="assets/sentinel.svg" width="350" alt="Sentinel — DIGITAL ASSET PROTECTION. Detects piracy through audio and video fingerprinting, with AI-assisted legal automation. Third place at ACM Nexus 2026. OpenCV · Flask · React"></a>
 </p>
 
 <p align="left">
@@ -30,8 +30,10 @@ I enjoy building intelligent systems, experimenting with algorithms and evaluati
 
 ## 03 — Technical Toolkit
 
-<img src="assets/languages.svg" width="16" alt=""> **Languages** · Python · Java · C · JavaScript<br>
-<img src="assets/retrieval.svg" width="16" alt=""> **AI & Retrieval** · RAG · LangChain · FAISS · BM25<br>
+<img src="assets/language-marks.svg" width="300" alt="Languages: Python, Java, C and JavaScript">
+
+<img src="assets/retrieval.svg" width="16" alt=""> **AI & Retrieval** · RAG · LangChain · FAISS · BM25
+
 <img src="assets/data.svg" width="16" alt=""> **Backend & Data** · Flask · Node.js · PostgreSQL · Neo4j · Supabase · MongoDB
 
 <img src="assets/footer.svg" width="680" alt="Build · Experiment · Iterate">
