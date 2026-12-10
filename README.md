@@ -1,6 +1,6 @@
 <img src="assets/header.svg" width="680" alt="Hello, world. Rockey Abraham — Computer Science · AI &amp; Software Engineering. Exploring intelligence through engineering.">
 
-[<img src="assets/linkedin.svg" width="15" alt=""> LinkedIn](https://www.linkedin.com/in/rockey-abraham) · [GitHub](https://github.com/RockeyyAbraham) · [<img src="assets/email.svg" width="16" alt=""> Email](mailto:rockeyy.abraham@gmail.com)
+**[LinkedIn](https://www.linkedin.com/in/rockey-abraham)**　·　**[GitHub](https://github.com/RockeyyAbraham)**　·　**[Email me](mailto:rockeyy.abraham@gmail.com)**
 
 ## 01 — About Me
 
@@ -15,13 +15,13 @@ I enjoy building intelligent systems, experimenting with algorithms and evaluati
 </p>
 
 <p align="left">
-  <a href="https://github.com/RockeyyAbraham/AIPacMan"><img src="assets/pacman.svg" width="360" alt="AI Pac-Man — MULTI-AGENT AI. A team extension of Berkeley CS188 Pac-Man with coordinated ghost search, predictive movement and tactical decision-making. Python · A* · Minimax · Alpha-Beta Pruning · Expectimax"></a>
-  <a href="https://github.com/RockeyyAbraham/15_RRR_ACMNexus26"><img src="assets/sentinel.svg" width="360" alt="Sentinel — DIGITAL ASSET PROTECTION. Detects piracy through audio and video fingerprinting, with AI-assisted legal automation. Third place at ACM Nexus 2026. OpenCV · Flask · React"></a>
+  <img src="assets/constellate.svg" width="360" alt="Constellate — GRAPH REASONING RESEARCH. Exploring graph link prediction and graph neural networks on OGB benchmarks, with a planned application to personal knowledge graphs. PyKEEN · PyTorch Geometric · OGB. In development.">
+  <a href="https://github.com/RockeyyAbraham/Nudge"><img src="assets/nudge.svg" width="360" alt="Nudge — AGENTIC AI / EDUCATION. An adaptive study coach for KTU students, designed around four agents for planning, progress tracking, learning and coaching. Python · LangChain · Flask · Supabase. In development."></a>
 </p>
 
 <p align="left">
-  <img src="assets/constellate.svg" width="360" alt="Constellate — GRAPH REASONING RESEARCH. Exploring graph link prediction and graph neural networks on OGB benchmarks, with a planned application to personal knowledge graphs. PyKEEN · PyTorch Geometric · OGB. In development.">
-  <a href="https://github.com/RockeyyAbraham/Nudge"><img src="assets/nudge.svg" width="360" alt="Nudge — AGENTIC AI / EDUCATION. An adaptive study coach for KTU students, designed around four agents for planning, progress tracking, learning and coaching. Python · LangChain · Flask · Supabase. In development."></a>
+  <a href="https://github.com/RockeyyAbraham/AIPacMan"><img src="assets/pacman.svg" width="360" alt="AI Pac-Man — MULTI-AGENT AI. A team extension of Berkeley CS188 Pac-Man with coordinated ghost search, predictive movement and tactical decision-making. Python · A* · Minimax · Alpha-Beta Pruning · Expectimax"></a>
+  <a href="https://github.com/RockeyyAbraham/15_RRR_ACMNexus26"><img src="assets/sentinel.svg" width="360" alt="Sentinel — DIGITAL ASSET PROTECTION. Detects piracy through audio and video fingerprinting, with AI-assisted legal automation. Third place at ACM Nexus 2026. OpenCV · Flask · React"></a>
 </p>
 
 <p align="left">

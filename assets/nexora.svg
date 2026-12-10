@@ -4,7 +4,7 @@
   <g transform="translate(18 7) scale(.85)" fill="none" stroke="#67e8f9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M2 7L12 2 22 7 12 12ZM2 12L12 17 22 12M2 17L12 22 22 17"/></g>
   <text x="48" y="23" font-size="11" fill="#67e8f9" font-weight="650" letter-spacing="1.1">FULL-STACK DEVELOPMENT</text>
   <text x="20" y="51" font-size="24" fill="#f0f6fc" font-weight="700" letter-spacing="0">Nexora</text>
-  <text x="20" y="74" font-size="16" fill="#c9d1d9" font-weight="400" letter-spacing="0">Full-stack dairy management platform with authentication, order processing and administrative workflows.</text>
+  <text x="20" y="79" font-size="16" fill="#c9d1d9">A dairy platform for managing sign-ins, orders and admin workflows.</text>
   <text x="20" y="101" font-size="15" fill="#8b949e" font-weight="400" letter-spacing="0">MongoDB · Express · React · Node.js</text>
 <path d="M825 24l9-9m-9 0h9v9" fill="none" stroke="#8b949e" stroke-width="1.7"/>
 </svg>
