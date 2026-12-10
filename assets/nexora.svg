@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="118" viewBox="0 0 860 118" font-family="Segoe UI,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="66" viewBox="0 0 860 66" font-family="Segoe UI,Arial,sans-serif">
   <title>Nexora</title>
-  <rect x="1" y="1" width="858" height="116" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="1" width="858" height="64" rx="12" fill="#0d1117" stroke="#30363d"/>
 <g transform="translate(22 19) scale(1.12)" fill="none" stroke="#67e8f9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M2 7L12 2 22 7 12 12ZM2 12L12 17 22 12M2 17L12 22 22 17"/></g>
   <text x="65" y="42" font-size="25" fill="#f0f6fc" font-weight="650">Nexora</text>
-  <text x="22" y="76" font-size="16" fill="#c9d1d9" font-weight="400">Orders, accounts and admin tools for dairy operations.</text>
 <path d="M823 35l10-10m-9 0h9v9" fill="none" stroke="#8b949e" stroke-width="1.5"/>
 </svg>

@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="118" viewBox="0 0 420 118" font-family="Segoe UI,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="66" viewBox="0 0 420 66" font-family="Segoe UI,Arial,sans-serif">
   <title>Constellate</title>
-  <rect x="1" y="1" width="418" height="116" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="1" width="418" height="64" rx="12" fill="#0d1117" stroke="#30363d"/>
 <g transform="translate(22 19) scale(1.12)" fill="none" stroke="#67e8f9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3 16L9 5 20 8 16 20 3 16M9 5L16 20M2 16H4M8 5H10M19 8H21"/></g>
   <text x="65" y="42" font-size="25" fill="#f0f6fc" font-weight="650">Constellate</text>
-  <text x="22" y="76" font-size="16" fill="#c9d1d9" font-weight="400">Finding missing links in knowledge graphs.</text>
-<circle cx="28" cy="97" r="3" fill="#a5b4fc"/>  <text x="39" y="101" font-size="13" fill="#a5b4fc" font-weight="400">In development</text>
 </svg>
