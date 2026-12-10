@@ -1,7 +1,6 @@
-<img src="assets/header.svg" width="100%" alt="Hello, world. Rockey Abraham — Computer Science · AI &amp; Software Engineering. Exploring intelligence through engineering.">
+<img src="assets/header.svg" width="680" alt="Hello, world. Rockey Abraham — Computer Science · AI &amp; Software Engineering. Exploring intelligence through engineering.">
 
-[LinkedIn](https://www.linkedin.com/in/rockey-abraham) · [GitHub](https://github.com/RockeyyAbraham) · [Email](mailto:rockeyy.abraham@gmail.com)
-<!-- Append the portfolio link to the social links above when the site launches. -->
+[<img src="assets/linkedin.svg" width="15" alt=""> LinkedIn](https://www.linkedin.com/in/rockey-abraham) · [GitHub](https://github.com/RockeyyAbraham) · [<img src="assets/email.svg" width="16" alt=""> Email](mailto:rockeyy.abraham@gmail.com)
 
 ## 01 — About Me
 
@@ -11,28 +10,34 @@ I enjoy building intelligent systems, experimenting with algorithms and evaluati
 
 ## 02 — Projects
 
-<p align="center">
-  <a href="https://github.com/RockeyyAbraham/SmartPet-HybridRAG"><img src="assets/smartpet.svg" width="100%" alt="SmartPet — RETRIEVAL SYSTEMS / GRAPH REASONING. Hybrid retrieval and graph-based reasoning for a veterinary AI assistant, developed during my research internship at IIT Patna. Node.js · FAISS · BM25 · Neo4j · Supabase. 65 queries, 7 variants, +30% NDCG@5 for PPR-enhanced versus baseline GraphRAG. Christo Philip researched, curated and trained the custom breed-specific embedding model."></a>
-</p>
+**[SmartPet](https://github.com/RockeyyAbraham/SmartPet-HybridRAG)** · *Retrieval systems / graph reasoning*<br>
+A veterinary AI assistant combining hybrid retrieval and graph reasoning, developed during my research internship at IIT Patna. Across **65 evaluation queries** and **7 retrieval variants**, Personalized PageRank-enhanced GraphRAG scored **30% higher on NDCG@5** than baseline GraphRAG.<br>
+<sub>Node.js · FAISS · BM25 · Neo4j · Supabase</sub>
 
-<p align="center">
-  <a href="https://github.com/RockeyyAbraham/AIPacMan"><img src="assets/pacman.svg" width="360" alt="AI Pac-Man — MULTI-AGENT AI. A team extension of Berkeley CS188 Pac-Man with coordinated ghost search, predictive movement and tactical decision-making. Python · A* · Minimax · Alpha-Beta Pruning · Expectimax"></a>
-  <a href="https://github.com/RockeyyAbraham/15_RRR_ACMNexus26"><img src="assets/sentinel.svg" width="360" alt="Sentinel — DIGITAL ASSET PROTECTION. Detects piracy through audio and video fingerprinting, with AI-assisted legal automation. Third place at ACM Nexus 2026. OpenCV · Flask · React"></a>
-</p>
+**[AI Pac-Man](https://github.com/RockeyyAbraham/AIPacMan)** · *Multi-agent AI*<br>
+A collaborative extension of Berkeley CS188 Pac-Man with coordinated ghost search, predictive movement and tactical decision-making.<br>
+<sub>Python · A* · Minimax · Alpha-Beta Pruning · Expectimax</sub>
 
-<p align="center">
-  <img src="assets/constellate.svg" width="360" alt="Constellate — GRAPH REASONING RESEARCH. Exploring graph link prediction and graph neural networks on OGB benchmarks, with a planned application to personal knowledge graphs. PyKEEN · PyTorch Geometric · OGB. In development.">
-  <a href="https://github.com/RockeyyAbraham/Nudge"><img src="assets/nudge.svg" width="360" alt="Nudge — AGENTIC AI / EDUCATION. An adaptive study coach for KTU students, designed around four agents for planning, progress tracking, learning and coaching. Python · LangChain · Flask · Supabase. In development."></a>
-</p>
+**[Sentinel](https://github.com/RockeyyAbraham/15_RRR_ACMNexus26)** · *Digital asset protection*<br>
+Audio and video fingerprinting for piracy detection, with AI-assisted legal automation. Third place at ACM Nexus 2026.<br>
+<sub>OpenCV · Flask · React</sub>
 
-<p align="center">
-  <a href="https://github.com/RockeyyAbraham/Nexora"><img src="assets/nexora.svg" width="100%" alt="Nexora — FULL-STACK DEVELOPMENT. Full-stack dairy management platform with authentication, order processing and administrative workflows. MongoDB · Express · React · Node.js"></a>
-</p>
+**Constellate** · *Graph reasoning research* · <sub>In development</sub><br>
+Exploring link prediction and graph neural networks on OGB benchmarks, with a planned application to personal knowledge graphs.<br>
+<sub>PyKEEN · PyTorch Geometric · OGB</sub>
+
+**[Nudge](https://github.com/RockeyyAbraham/Nudge)** · *Agentic AI / education* · <sub>In development</sub><br>
+An adaptive study coach for KTU students, designed around four agents for planning, progress tracking, learning and coaching.<br>
+<sub>Python · LangChain · Flask · Supabase</sub>
+
+**[Nexora](https://github.com/RockeyyAbraham/Nexora)** · *Full-stack development*<br>
+A dairy management platform with authentication, order processing and administrative workflows.<br>
+<sub>MongoDB · Express · React · Node.js</sub>
 
 ## 03 — Technical Toolkit
 
-**Languages**　 `Python` · `Java` · `C` · `JavaScript`<br>
-**AI & Retrieval**　 `RAG` · `LangChain` · `FAISS` · `BM25`<br>
-**Backend & Data**　 `Flask` · `Node.js` · `PostgreSQL` · `Neo4j` · `Supabase` · `MongoDB`
+<img src="assets/languages.svg" width="16" alt=""> **Languages** · Python · Java · C · JavaScript<br>
+<img src="assets/retrieval.svg" width="16" alt=""> **AI & Retrieval** · RAG · LangChain · FAISS · BM25<br>
+<img src="assets/data.svg" width="16" alt=""> **Backend & Data** · Flask · Node.js · PostgreSQL · Neo4j · Supabase · MongoDB
 
-<img src="assets/footer.svg" width="100%" alt="Build · Experiment · Iterate">
+<img src="assets/footer.svg" width="680" alt="Build · Experiment · Iterate">
