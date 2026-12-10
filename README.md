@@ -1,16 +1,38 @@
-## Hi there 👋
+<img src="assets/header.svg" width="100%" alt="Hello, world. Rockey Abraham — Computer Science · AI &amp; Software Engineering. Exploring intelligence through engineering.">
 
-<!--
-**RockeyyAbraham/RockeyyAbraham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[LinkedIn](https://www.linkedin.com/in/rockey-abraham) · [GitHub](https://github.com/RockeyyAbraham) · [Email](mailto:rockeyy.abraham@gmail.com)
+<!-- Append the portfolio link to the social links above when the site launches. -->
 
-Here are some ideas to get you started:
+## 01 — About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a third-year Computer Science undergraduate at Muthoot Institute of Technology and Science, interested in applied AI, information retrieval and backend engineering.
+
+I enjoy building intelligent systems, experimenting with algorithms and evaluating how they perform beyond the prototype.
+
+## 02 — Projects
+
+<p align="center">
+  <a href="https://github.com/RockeyyAbraham/SmartPet-HybridRAG"><img src="assets/smartpet.svg" width="100%" alt="SmartPet — RETRIEVAL SYSTEMS / GRAPH REASONING. Hybrid retrieval and graph-based reasoning for a veterinary AI assistant, developed during my research internship at IIT Patna. Node.js · FAISS · BM25 · Neo4j · Supabase. 65 queries, 7 variants, +30% NDCG@5 for PPR-enhanced versus baseline GraphRAG. Christo Philip researched, curated and trained the custom breed-specific embedding model."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RockeyyAbraham/AIPacMan"><img src="assets/pacman.svg" width="360" alt="AI Pac-Man — MULTI-AGENT AI. A team extension of Berkeley CS188 Pac-Man with coordinated ghost search, predictive movement and tactical decision-making. Python · A* · Minimax · Alpha-Beta Pruning · Expectimax"></a>
+  <a href="https://github.com/RockeyyAbraham/15_RRR_ACMNexus26"><img src="assets/sentinel.svg" width="360" alt="Sentinel — DIGITAL ASSET PROTECTION. Detects piracy through audio and video fingerprinting, with AI-assisted legal automation. Third place at ACM Nexus 2026. OpenCV · Flask · React"></a>
+</p>
+
+<p align="center">
+  <img src="assets/constellate.svg" width="360" alt="Constellate — GRAPH REASONING RESEARCH. Exploring graph link prediction and graph neural networks on OGB benchmarks, with a planned application to personal knowledge graphs. PyKEEN · PyTorch Geometric · OGB. In development.">
+  <a href="https://github.com/RockeyyAbraham/Nudge"><img src="assets/nudge.svg" width="360" alt="Nudge — AGENTIC AI / EDUCATION. An adaptive study coach for KTU students, designed around four agents for planning, progress tracking, learning and coaching. Python · LangChain · Flask · Supabase. In development."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RockeyyAbraham/Nexora"><img src="assets/nexora.svg" width="100%" alt="Nexora — FULL-STACK DEVELOPMENT. Full-stack dairy management platform with authentication, order processing and administrative workflows. MongoDB · Express · React · Node.js"></a>
+</p>
+
+## 03 — Technical Toolkit
+
+**Languages**　 `Python` · `Java` · `C` · `JavaScript`<br>
+**AI & Retrieval**　 `RAG` · `LangChain` · `FAISS` · `BM25`<br>
+**Backend & Data**　 `Flask` · `Node.js` · `PostgreSQL` · `Neo4j` · `Supabase` · `MongoDB`
+
+<img src="assets/footer.svg" width="100%" alt="Build · Experiment · Iterate">
