@@ -10,7 +10,6 @@
 
 <p align="center">
 <a href="https://github.com/RockeyyAbraham/SmartPet-HybridRAG"><img src="assets/projects/smartpet.svg" width="650" alt="SmartPet. Hybrid RAG &amp; graph reasoning. IIT Patna research internship. 65 evaluation queries, 7 retrieval variants. +30% NDCG@5 for PPR-enhanced GraphRAG vs. baseline GraphRAG"></a><br>
-<sub>Christo Philip developed the custom breed-specific embedding model.</sub>
 </p>
 
 <p align="center">
