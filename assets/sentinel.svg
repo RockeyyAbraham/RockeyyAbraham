@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="66" viewBox="0 0 420 66" font-family="Segoe UI,Arial,sans-serif">
-  <title>Sentinel</title>
-  <rect x="1" y="1" width="418" height="64" rx="12" fill="#0d1117" stroke="#30363d"/>
-<g transform="translate(22 19) scale(1.12)" fill="none" stroke="#67e8f9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2L21 6V12Q20 18 12 22Q4 18 3 12V6ZM7 12H9L11 8 14 16 16 12H18"/></g>
-  <text x="65" y="42" font-size="25" fill="#f0f6fc" font-weight="650">Sentinel</text>
-<path d="M383 35l10-10m-9 0h9v9" fill="none" stroke="#8b949e" stroke-width="1.5"/>
-</svg>

@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="66" viewBox="0 0 420 66" font-family="Segoe UI,Arial,sans-serif">
-  <title>AI Pac-Man</title>
-  <rect x="1" y="1" width="418" height="64" rx="12" fill="#0d1117" stroke="#30363d"/>
-<g transform="translate(22 19) scale(1.12)" fill="none" stroke="#67e8f9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M7 6H17Q21 6 22 17Q22 21 19 19L15 15H9L5 19Q1 21 2 16Q3 6 7 6ZM5 10H11M8 7V13M16 10H17M18 12H19"/></g>
-  <text x="65" y="42" font-size="25" fill="#f0f6fc" font-weight="650">AI Pac-Man</text>
-<path d="M383 35l10-10m-9 0h9v9" fill="none" stroke="#8b949e" stroke-width="1.5"/>
-</svg>

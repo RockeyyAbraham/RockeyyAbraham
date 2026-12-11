@@ -1,39 +1,45 @@
-<img src="assets/header.svg" width="680" alt="Hello, world. Rockey Abraham — Computer Science · AI &amp; Software Engineering. Exploring intelligence through engineering.">
+<img src="assets/orbit/header.svg" width="100%" alt="Rockey Abraham. AI · RESEARCH · ENGINEERING. Building systems that retrieve, reason and learn.">
 
-**[LinkedIn](https://www.linkedin.com/in/rockey-abraham)**　·　**[GitHub](https://github.com/RockeyyAbraham)**　·　**[Email me](mailto:rockeyy.abraham@gmail.com)**
+<p align="center"><a href="https://www.linkedin.com/in/rockey-abraham"><img src="assets/social/linkedin.svg" width="95" alt="LinkedIn"></a> <a href="https://github.com/RockeyyAbraham"><img src="assets/social/github.svg" width="95" alt="GitHub"></a> <a href="mailto:rockeyy.abraham@gmail.com"><img src="assets/social/email.svg" width="95" alt="Email"></a></p>
 
-## 01 — About Me
+<img src="assets/orbit/star-divider.svg" width="100%" alt="">
 
-I'm a third-year Computer Science undergraduate at Muthoot Institute of Technology and Science, interested in applied AI, information retrieval and backend engineering.
+<p align="center">Computer Science undergraduate at MITS. Exploring applied AI, graph reasoning and intelligent software.</p>
 
-I enjoy building intelligent systems, experimenting with algorithms and evaluating how they perform beyond the prototype.
+## Projects
 
-## 02 — Projects
+<a href="https://github.com/RockeyyAbraham/SmartPet-HybridRAG"><img src="assets/projects/smartpet.svg" width="100%" alt="SmartPet. Hybrid RAG &amp; graph reasoning. IIT Patna research internship. 65 evaluation queries, 7 retrieval variants. +30% NDCG@5 for PPR-enhanced GraphRAG vs. baseline GraphRAG"></a>
 
-<p align="left">
-  <a href="https://github.com/RockeyyAbraham/SmartPet-HybridRAG"><img src="assets/smartpet.svg" width="724" alt="SmartPet — RETRIEVAL SYSTEMS / GRAPH REASONING. Hybrid retrieval and graph-based reasoning for a veterinary AI assistant, developed during my research internship at IIT Patna. Node.js · FAISS · BM25 · Neo4j · Supabase. 65 queries, 7 variants, +30% NDCG@5 for PPR-enhanced versus baseline GraphRAG."></a>
-</p>
+<sub>Christo Philip developed the custom breed-specific embedding model.</sub>
 
-<p align="left">
-  <img src="assets/constellate.svg" width="350" alt="Constellate"> &ensp;
-  <a href="https://github.com/RockeyyAbraham/Nudge"><img src="assets/nudge.svg" width="350" alt="Nudge"></a>
-</p>
+<picture><source media="(max-width: 600px)" srcset="assets/projects/constellate-mobile.svg"><img src="assets/projects/constellate.svg" width="100%" alt="Constellate. Link prediction &amp; graph neural networks. In development."></picture>
 
-<p align="left">
-  <a href="https://github.com/RockeyyAbraham/AIPacMan"><img src="assets/pacman.svg" width="350" alt="AI Pac-Man"></a> &ensp;
-  <a href="https://github.com/RockeyyAbraham/15_RRR_ACMNexus26"><img src="assets/sentinel.svg" width="350" alt="Sentinel"></a>
-</p>
+<a href="https://github.com/RockeyyAbraham/Nudge"><picture><source media="(max-width: 600px)" srcset="assets/projects/nudge-mobile.svg"><img src="assets/projects/nudge.svg" width="100%" alt="Nudge. Adaptive multi-agent study coach. In development."></picture></a>
 
-<p align="left">
-  <a href="https://github.com/RockeyyAbraham/Nexora"><img src="assets/nexora.svg" width="724" alt="Nexora"></a>
-</p>
+<a href="https://github.com/RockeyyAbraham/AIPacMan"><picture><source media="(max-width: 600px)" srcset="assets/projects/pacman-mobile.svg"><img src="assets/projects/pacman.svg" width="100%" alt="AI Pac-Man. Coordinated multi-agent intelligence. Collaborative extension of Berkeley CS188 Pac-Man."></picture></a>
 
-## 03 — Technical Toolkit
+<a href="https://github.com/RockeyyAbraham/15_RRR_ACMNexus26"><picture><source media="(max-width: 600px)" srcset="assets/projects/sentinel-mobile.svg"><img src="assets/projects/sentinel.svg" width="100%" alt="Sentinel. Audio-visual piracy detection. Third place at ACM Nexus 2026."></picture></a>
 
-<img src="assets/language-marks.svg" width="300" alt="Languages: Python, Java, C and JavaScript"> <img src="assets/backend-marks.svg" width="300" alt="SQL, Node.js, PostgreSQL and MongoDB">
+<a href="https://github.com/RockeyyAbraham/Nexora"><picture><source media="(max-width: 600px)" srcset="assets/projects/nexora-mobile.svg"><img src="assets/projects/nexora.svg" width="100%" alt="Nexora. Full-stack management platform. MERN dairy management platform."></picture></a>
 
-<img src="assets/retrieval.svg" width="16" alt=""> **AI & Retrieval** · RAG · LangChain · FAISS · BM25
+<img src="assets/orbit/star-divider.svg" width="100%" alt="">
 
-<img src="assets/data.svg" width="16" alt=""> **Backend & Data** · Flask · Neo4j · Supabase
+## Tech stack
 
-<img src="assets/footer.svg" width="680" alt="Build · Experiment · Iterate">
+<img src="assets/tech/group-1.svg" width="310" alt="LANGUAGES &amp; WEB">
+
+<img src="assets/tech/python.svg" width="74" alt="Python"> <img src="assets/tech/java.svg" width="74" alt="Java"> <img src="assets/tech/c.svg" width="74" alt="C"> <img src="assets/tech/cplusplus.svg" width="74" alt="C++"> <img src="assets/tech/javascript.svg" width="74" alt="JavaScript"> <img src="assets/tech/typescript.svg" width="74" alt="TypeScript"> <img src="assets/tech/html5.svg" width="74" alt="HTML5"> <img src="assets/tech/css3.svg" width="74" alt="CSS3"> <img src="assets/tech/sql.svg" width="74" alt="SQL">
+
+---
+
+<img src="assets/tech/group-2.svg" width="310" alt="FRAMEWORKS &amp; DATABASES">
+
+<img src="assets/tech/react.svg" width="74" alt="React"> <img src="assets/tech/nodejs.svg" width="74" alt="Node.js"> <img src="assets/tech/express.svg" width="74" alt="Express.js"> <img src="assets/tech/flask.svg" width="74" alt="Flask"> <img src="assets/tech/tailwindcss.svg" width="74" alt="Tailwind CSS"> <img src="assets/tech/postgresql.svg" width="74" alt="PostgreSQL"> <img src="assets/tech/mongodb.svg" width="74" alt="MongoDB"> <img src="assets/tech/supabase.svg" width="74" alt="Supabase"> <img src="assets/tech/neo4j.svg" width="74" alt="Neo4j"> <img src="assets/tech/redis.svg" width="74" alt="Redis"> <img src="assets/tech/sqlite.svg" width="74" alt="SQLite">
+
+---
+
+<img src="assets/tech/group-3.svg" width="310" alt="DEVELOPMENT TOOLS &amp; PLATFORMS">
+
+<img src="assets/tech/git.svg" width="74" alt="Git"> <img src="assets/tech/github.svg" width="74" alt="GitHub"> <img src="assets/tech/vscode.svg" width="74" alt="VS Code"> <img src="assets/tech/linux.svg" width="74" alt="Linux"> <img src="assets/tech/jupyter.svg" width="74" alt="Jupyter"> <img src="assets/tech/n8n.svg" width="74" alt="n8n"> <img src="assets/tech/arduino.svg" width="74" alt="Arduino"> <img src="assets/tech/obsidian.svg" width="74" alt="Obsidian">
+
+<img src="assets/orbit/footer.svg" width="100%" alt="Build / Experiment / Iterate">
