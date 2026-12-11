@@ -8,19 +8,18 @@
 
 ## Projects
 
-<a href="https://github.com/RockeyyAbraham/SmartPet-HybridRAG"><img src="assets/projects/smartpet.svg" width="100%" alt="SmartPet. Hybrid RAG &amp; graph reasoning. IIT Patna research internship. 65 evaluation queries, 7 retrieval variants. +30% NDCG@5 for PPR-enhanced GraphRAG vs. baseline GraphRAG"></a>
-
+<p align="center">
+<a href="https://github.com/RockeyyAbraham/SmartPet-HybridRAG"><img src="assets/projects/smartpet.svg" width="650" alt="SmartPet. Hybrid RAG &amp; graph reasoning. IIT Patna research internship. 65 evaluation queries, 7 retrieval variants. +30% NDCG@5 for PPR-enhanced GraphRAG vs. baseline GraphRAG"></a><br>
 <sub>Christo Philip developed the custom breed-specific embedding model.</sub>
+</p>
 
-<picture><source media="(max-width: 600px)" srcset="assets/projects/constellate-mobile.svg"><img src="assets/projects/constellate.svg" width="100%" alt="Constellate. Link prediction &amp; graph neural networks. In development."></picture>
-
-<a href="https://github.com/RockeyyAbraham/Nudge"><picture><source media="(max-width: 600px)" srcset="assets/projects/nudge-mobile.svg"><img src="assets/projects/nudge.svg" width="100%" alt="Nudge. Adaptive multi-agent study coach. In development."></picture></a>
-
-<a href="https://github.com/RockeyyAbraham/AIPacMan"><picture><source media="(max-width: 600px)" srcset="assets/projects/pacman-mobile.svg"><img src="assets/projects/pacman.svg" width="100%" alt="AI Pac-Man. Coordinated multi-agent intelligence. Collaborative extension of Berkeley CS188 Pac-Man."></picture></a>
-
-<a href="https://github.com/RockeyyAbraham/15_RRR_ACMNexus26"><picture><source media="(max-width: 600px)" srcset="assets/projects/sentinel-mobile.svg"><img src="assets/projects/sentinel.svg" width="100%" alt="Sentinel. Audio-visual piracy detection. Third place at ACM Nexus 2026."></picture></a>
-
-<a href="https://github.com/RockeyyAbraham/Nexora"><picture><source media="(max-width: 600px)" srcset="assets/projects/nexora-mobile.svg"><img src="assets/projects/nexora.svg" width="100%" alt="Nexora. Full-stack management platform. MERN dairy management platform."></picture></a>
+<p align="center">
+<picture><source media="(max-width: 600px)" srcset="assets/projects/constellate-mobile.svg"><img src="assets/projects/constellate.svg" width="650" alt="Constellate. Link prediction &amp; graph neural networks. In development."></picture><br>
+<a href="https://github.com/RockeyyAbraham/Nudge"><picture><source media="(max-width: 600px)" srcset="assets/projects/nudge-mobile.svg"><img src="assets/projects/nudge.svg" width="650" alt="Nudge. Adaptive multi-agent study coach. In development."></picture></a><br>
+<a href="https://github.com/RockeyyAbraham/AIPacMan"><picture><source media="(max-width: 600px)" srcset="assets/projects/pacman-mobile.svg"><img src="assets/projects/pacman.svg" width="650" alt="AI Pac-Man. Coordinated multi-agent intelligence. Collaborative extension of Berkeley CS188 Pac-Man."></picture></a><br>
+<a href="https://github.com/RockeyyAbraham/15_RRR_ACMNexus26"><picture><source media="(max-width: 600px)" srcset="assets/projects/sentinel-mobile.svg"><img src="assets/projects/sentinel.svg" width="650" alt="Sentinel. Audio-visual piracy detection. Third place at ACM Nexus 2026."></picture></a><br>
+<a href="https://github.com/RockeyyAbraham/Nexora"><picture><source media="(max-width: 600px)" srcset="assets/projects/nexora-mobile.svg"><img src="assets/projects/nexora.svg" width="650" alt="Nexora. Full-stack management platform. MERN dairy management platform."></picture></a>
+</p>
 
 <img src="assets/orbit/star-divider.svg" width="100%" alt="">
 
